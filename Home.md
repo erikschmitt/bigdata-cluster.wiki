@@ -11,6 +11,7 @@
 
 * Sentimentpackage für Spark
 [https://spark-packages.org/package/JohnSnowLabs/spark-nlp](https://spark-packages.org/package/JohnSnowLabs/spark-nlp)
+* altertnative Sentiment Alayse per Python in Spark [https://peymankor.netlify.app/post/pyspark_docker/](https://peymankor.netlify.app/post/pyspark_docker/)
 
 ### Webseite/Dashboard
 * Chartframework
