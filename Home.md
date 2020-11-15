@@ -17,3 +17,7 @@
 * Chartframework
 [https://www.amcharts.com/](https://www.amcharts.com/)
 
+### Kafka Producer
+* Dokumentation
+[https://kafka-python.readthedocs.io/en/master/apidoc/KafkaProducer.html]
+
